@@ -1,0 +1,9 @@
+datasets
+ipykernel
+matplotlib
+numpy
+sacrebleu
+seaborn
+spacy
+torch
+torchtext
